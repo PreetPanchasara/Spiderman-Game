@@ -1,2 +1,3 @@
 # Spiderman-Game
+Author-Preet Panchasara
 I made my first game. by using vide coding to make it easy. i actually made spiderman game...
